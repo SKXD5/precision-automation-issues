@@ -1,0 +1,72 @@
+name: Bug report
+description: Report a bug, crash, or compatibility problem
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Please search existing issues first and remove personal information and secrets from logs.
+  - type: input
+    id: version
+    attributes:
+      label: Precision Automation version
+      placeholder: 0.1.0-beta.1
+    validations:
+      required: true
+  - type: input
+    id: minecraft
+    attributes:
+      label: Minecraft version
+      placeholder: 26.1.2
+    validations:
+      required: true
+  - type: input
+    id: neoforge
+    attributes:
+      label: NeoForge version
+      placeholder: 26.1.2.130
+    validations:
+      required: true
+  - type: input
+    id: java
+    attributes:
+      label: Java version
+      placeholder: '25'
+  - type: dropdown
+    id: environment
+    attributes:
+      label: Environment
+      options:
+        - Singleplayer
+        - Multiplayer / dedicated server
+        - Both
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      placeholder: '1. Place a controller...'
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: mods
+    attributes:
+      label: Other mods and automation setup
+      description: Include JEI version if installed, target machine, and relevant modpack details.
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Logs, crash reports, and screenshots
+      description: Paste a sanitized log link or attach screenshots. Remove secrets and personal information.
